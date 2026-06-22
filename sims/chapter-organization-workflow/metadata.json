@@ -1,0 +1,59 @@
+{
+  "title": "Chapter Organization Workflow Diagram",
+  "description": "Flowchart showing chapter content organization decisions with dependency checks and finalization.",
+  "subject": "Intelligent textbook chapter design workflow",
+  "creator": "Claude AI with Mermaid Generator Skill",
+  "date": "2026-02-14",
+  "type": "Interactive Workflow Diagram",
+  "format": "text/html",
+  "language": "en-US",
+  "coverage": "Chapter planning and section organization",
+  "rights": "CC BY-NC-SA 4.0",
+  "audience": "Educators, instructional designers, curriculum developers",
+  "diagram_type": "flowchart",
+  "direction": "TD",
+  "node_count": 11,
+  "edge_count": 12,
+  "concepts": [
+    "chapter planning",
+    "concept dependencies",
+    "linear structure",
+    "branching structure",
+    "section sequencing",
+    "non-text elements",
+    "dependency verification",
+    "chapter finalization"
+  ],
+  "bloom_taxonomy": "Analyze",
+  "library": "mermaid.js",
+  "library_version": "11",
+  "version": "1.2",
+  "educational": {
+    "learningResourceType": "simulation",
+    "interactivityType": "active",
+    "interactivityLevel": "medium",
+    "typicalAgeRange": "15-99",
+    "timeRequired": "PT10M"
+  },
+  "pedagogical": {
+    "pattern": "workflow analysis",
+    "bloomAlignment": [
+      "understand",
+      "analyze",
+      "evaluate"
+    ],
+    "bloomVerbs": [
+      "illustrate",
+      "examine",
+      "verify",
+      "reorganize"
+    ],
+    "pacing": "self-paced",
+    "supportsPrediction": true,
+    "dataVisibility": "high",
+    "feedbackType": [
+      "visual"
+    ],
+    "interactionStyle": "hover-explore"
+  }
+}
